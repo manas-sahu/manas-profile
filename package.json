@@ -19,7 +19,7 @@
     "react-router-dom": "^7.18.7",
     "react-tilt": "^1.0.2",
     "react-vertical-timeline-component": "^3.6.0",
-    "three": "^0.149.0"
+    "three": "^0.159.0"
   },
   "devDependencies": {
     "@types/react": "^18.0.27",
@@ -29,5 +29,8 @@
     "postcss": "^8.5.10",
     "tailwindcss": "^3.2.6",
     "vite": "^8.4.2"
+  },
+  "engines": {
+    "node": "24.x"
   }
 }
